@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>תמונת מצב: סוכן השירות של אופק רכב</title>
+<style>
+:root { --bg:#eef1f5; --card:#fff; --ink:#0f1a2b; --soft:#4a5872; --line:#d3dae4; --teal:#2f8f86; --amber:#d98a1c; --red:#c2413a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1a2b; --card:#18263b; --ink:#eef1f5; --soft:#a9b7cc; --line:#2b3c56; --teal:#6fd1c6; --amber:#f2a63b; --red:#ff8a80; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "Segoe UI", Arial, sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:24px 16px 60px; }
+h1 { font-size:28px; margin:0 0 4px; } h2 { font-size:20px; margin:32px 0 10px; }
+.muted { color:var(--soft); font-size:14px; }
+.tiles { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:10px; margin-top:18px; }
+.tile { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+.tile b { display:block; font-size:26px; direction:ltr; text-align:right; font-variant-numeric:tabular-nums; }
+.tile span { color:var(--soft); font-size:14px; }
+.ins { background:var(--card); border:1px solid var(--line); border-right:4px solid var(--amber); border-radius:10px; padding:10px 18px; }
+.ins li { margin:6px 0; }
+.charts { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; }
+figure { margin:0; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; }
+figcaption { font-weight:600; margin-bottom:6px; }
+svg { width:100%; height:auto; } svg rect:hover { opacity:.75; }
+.ax { font-size:11px; fill:var(--soft); text-anchor:middle; } .base { stroke:var(--line); stroke-width:1; }
+.tw { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:10px; }
+table { border-collapse:collapse; width:100%; font-size:15px; }
+th, td { padding:8px 12px; text-align:right; border-bottom:1px solid var(--line); white-space:nowrap; font-variant-numeric:tabular-nums; }
+th { color:var(--soft); font-weight:600; font-size:13px; }
+code { direction:ltr; unicode-bidi:isolate; font-size:13px; color:var(--soft); }
+.share { display:inline-block; width:90px; height:8px; background:var(--line); border-radius:4px; vertical-align:middle; overflow:hidden; }
+.share i { display:block; height:100%; border-radius:4px; }
+</style></head><body><main>
+<h1>תמונת מצב: סוכן השירות של אופק רכב</h1>
+<div class="muted">2026-12-01 – 2026-12-01 · מקור: db:runs/before.db</div>
+<div class="tiles"><div class="tile"><span>שיחות</span><b>40</b></div><div class="tile"><span>תורות</span><b>63</b></div><div class="tile"><span>זמן תגובה p50</span><b>419ms</b></div><div class="tile"><span>זמן תגובה p95</span><b>749ms</b></div><div class="tile"><span>עלות לשיחה</span><b>$0.0119</b></div><div class="tile"><span>עלות כוללת</span><b>$0.4755</b></div><div class="tile"><span>שגיאות כלים</span><b>1.8%</b></div><div class="tile"><span>תורות עם לולאה</span><b>0.0%</b></div><div class="tile"><span>אגודל למעלה</span><b>76.2%</b></div><div class="tile"><span>תשובות עם מקור</span><b>84.1%</b></div></div>
+<h2>מה רואים</h2>
+<ul class="ins"><li><b>השלב האיטי ביותר:</b> תורים במוסך <code>check_service_slots</code>: p95 של 475ms לקריאה, ו־48.4% מזמן התור בתורות שבהן הוא נקרא. בסך הכול, הקריאות למודל הן 85.5% מהזמן.</li><li><b>השלב היקר ביותר:</b> קריאת המודל שאחרי חיפוש במסמכים <code>search_docs</code>: 30.9% מכל העלות, בממוצע 2,876 טוקני קלט, לעומת 1,172 בקריאה הראשונה של כל תור.</li><li><b>איכות:</b> 76.2% אגודל למעלה מתוך 42 דירוגים; 84.1% מהתשובות מצביעות על מקור.</li></ul>
+<h2>לפי יום</h2>
+<div class="charts">
+<figure><figcaption>עלות ממוצעת לשיחה <span class="muted">· שיא: $0.0119 ב־2026-12-01</span></figcaption><svg viewBox="0 0 640 200" role="img" aria-label="עלות ממוצעת לשיחה"><line x1="10" x2="630" y1="174" y2="174" class="base"/><g><rect x="13.0" y="18.0" width="614.0" height="156.0" rx="3" fill="var(--amber)"><title>2026-12-01: $0.0119</title></rect><text x="320.0" y="192" class="ax">12-01</text></g></svg></figure>
+<figure><figcaption>זמן תגובה p95 לתור <span class="muted">· שיא: 749ms ב־2026-12-01</span></figcaption><svg viewBox="0 0 640 200" role="img" aria-label="זמן תגובה p95 לתור"><line x1="10" x2="630" y1="174" y2="174" class="base"/><g><rect x="13.0" y="18.0" width="614.0" height="156.0" rx="3" fill="var(--teal)"><title>2026-12-01: 749ms</title></rect><text x="320.0" y="192" class="ax">12-01</text></g></svg></figure>
+<figure><figcaption>תורות עם לולאה <span class="muted">· שיא: 0.0% ב־2026-12-01</span></figcaption><svg viewBox="0 0 640 200" role="img" aria-label="תורות עם לולאה"><line x1="10" x2="630" y1="174" y2="174" class="base"/><g><rect x="13.0" y="174.0" width="614.0" height="1.0" rx="3" fill="var(--red)"><title>2026-12-01: 0.0%</title></rect><text x="320.0" y="192" class="ax">12-01</text></g></svg></figure>
+<figure><figcaption>אגודל למעלה <span class="muted">· שיא: 76.2% ב־2026-12-01</span></figcaption><svg viewBox="0 0 640 200" role="img" aria-label="אגודל למעלה"><line x1="10" x2="630" y1="174" y2="174" class="base"/><g><rect x="13.0" y="18.0" width="614.0" height="156.0" rx="3" fill="var(--teal)"><title>2026-12-01: 76.2%</title></rect><text x="320.0" y="192" class="ax">12-01</text></g></svg></figure>
+</div>
+<h2>לאן הולך הזמן, ולאן הולך הכסף</h2>
+<div class="tw"><table><thead><tr><th>צעד</th><th>קריאות</th><th>p50</th><th>p95</th><th>חלק מהזמן</th><th>מזמן התור שלו</th><th>חלק מהעלות</th><th>שגיאות</th></tr></thead><tbody><tr><td>מודל <code>claude-sonnet-5-5</code></td><td>118</td><td>192ms</td><td>265ms</td><td><span class="share"><i style="width:85.5%;background:var(--teal)"></i></span> 85.5%</td><td>85.5%</td><td><span class="share"><i style="width:100.0%;background:var(--amber)"></i></span> 100.0%</td><td>0.0%</td></tr><tr><td>תורים במוסך <code>check_service_slots</code></td><td>7</td><td>336ms</td><td>475ms</td><td><span class="share"><i style="width:8.8%;background:var(--teal)"></i></span> 8.8%</td><td>48.4%</td><td><span class="share"><i style="width:0.0%;background:var(--amber)"></i></span> 0.0%</td><td>0.0%</td></tr><tr><td>פתיחת פנייה <code>open_ticket</code></td><td>15</td><td>55ms</td><td>80ms</td><td><span class="share"><i style="width:3.1%;background:var(--teal)"></i></span> 3.1%</td><td>14.6%</td><td><span class="share"><i style="width:0.0%;background:var(--amber)"></i></span> 0.0%</td><td>6.7%</td></tr><tr><td>חיפוש במסמכים <code>search_docs</code></td><td>21</td><td>26ms</td><td>35ms</td><td><span class="share"><i style="width:2.1%;background:var(--teal)"></i></span> 2.1%</td><td>5.8%</td><td><span class="share"><i style="width:0.0%;background:var(--amber)"></i></span> 0.0%</td><td>0.0%</td></tr><tr><td>מחירון <code>get_price</code></td><td>8</td><td>8ms</td><td>12ms</td><td><span class="share"><i style="width:0.3%;background:var(--teal)"></i></span> 0.3%</td><td>1.9%</td><td><span class="share"><i style="width:0.0%;background:var(--amber)"></i></span> 0.0%</td><td>0.0%</td></tr><tr><td>קודי התרעה <code>lookup_warning_code</code></td><td>4</td><td>8ms</td><td>12ms</td><td><span class="share"><i style="width:0.1%;background:var(--teal)"></i></span> 0.1%</td><td>2.0%</td><td><span class="share"><i style="width:0.0%;background:var(--amber)"></i></span> 0.0%</td><td>0.0%</td></tr></tbody></table></div>
+<p class="muted">העלות כולה נמצאת בקריאות למודל. כדי לדעת מה מייקר אותן, מסתכלים על הצעד שלפני כל קריאה: התוצאה שלו נכנסת להקשר.</p>
+<div class="tw"><table><thead><tr><th>קריאת מודל אחרי</th><th>קריאות</th><th>טוקני קלט בממוצע</th><th>עלות</th><th>חלק מהעלות</th></tr></thead><tbody><tr><td>שאלת הלקוח <code>שאלת הלקוח</code></td><td>63</td><td>1,172</td><td>$0.2121</td><td><span class="share"><i style="width:44.6%;background:var(--amber)"></i></span> 44.6%</td></tr><tr><td>חיפוש במסמכים <code>search_docs</code></td><td>21</td><td>2,876</td><td>$0.1472</td><td><span class="share"><i style="width:30.9%;background:var(--amber)"></i></span> 30.9%</td></tr><tr><td>פתיחת פנייה <code>open_ticket</code></td><td>15</td><td>1,127</td><td>$0.0473</td><td><span class="share"><i style="width:9.9%;background:var(--amber)"></i></span> 9.9%</td></tr><tr><td>מחירון <code>get_price</code></td><td>8</td><td>1,327</td><td>$0.0310</td><td><span class="share"><i style="width:6.5%;background:var(--amber)"></i></span> 6.5%</td></tr><tr><td>תורים במוסך <code>check_service_slots</code></td><td>7</td><td>1,124</td><td>$0.0231</td><td><span class="share"><i style="width:4.9%;background:var(--amber)"></i></span> 4.9%</td></tr><tr><td>קודי התרעה <code>lookup_warning_code</code></td><td>4</td><td>1,108</td><td>$0.0149</td><td><span class="share"><i style="width:3.1%;background:var(--amber)"></i></span> 3.1%</td></tr></tbody></table></div>
+<h2>לפי גרסת הסוכן</h2>
+<div class="tw"><table><thead><tr><th>גרסה</th><th>תורות</th><th>עלות לתור</th><th>p95</th><th>שגיאות כלים</th><th>לולאות</th><th>אגודל למעלה</th></tr></thead><tbody><tr><td>v1.3</td><td>63</td><td>$0.0076</td><td>749ms</td><td>1.8%</td><td>0.0%</td><td>76.2%</td></tr></tbody></table></div>
+<h2>לפי סוג הבקשה (הכלי הראשון בתור)</h2>
+<div class="tw"><table><thead><tr><th>סוג</th><th>תורות</th><th>עלות לתור</th><th>p95</th><th>שגיאות כלים</th><th>אגודל למעלה</th></tr></thead><tbody><tr><td>חיפוש במסמכים <code>search_docs</code></td><td>20</td><td>$0.0104</td><td>537ms</td><td>0.0%</td><td>73.3%</td></tr><tr><td>פתיחת פנייה <code>open_ticket</code></td><td>14</td><td>$0.0065</td><td>527ms</td><td>6.7%</td><td>77.8%</td></tr><tr><td>שיחה בלי כלי <code>chat</code></td><td>10</td><td>$0.0037</td><td>220ms</td><td>0.0%</td><td>66.7%</td></tr><tr><td>מחירון <code>get_price</code></td><td>8</td><td>$0.0084</td><td>659ms</td><td>0.0%</td><td>66.7%</td></tr><tr><td>תורים במוסך <code>check_service_slots</code></td><td>7</td><td>$0.0065</td><td>854ms</td><td>0.0%</td><td>100.0%</td></tr><tr><td>קודי התרעה <code>lookup_warning_code</code></td><td>4</td><td>$0.0069</td><td>474ms</td><td>0.0%</td><td>100.0%</td></tr></tbody></table></div>
+<h2>שגיאות נפוצות</h2>
+<div class="tw"><table><thead><tr><th>שגיאה</th><th>פעמים</th></tr></thead><tbody><tr><td><code>open_ticket: 503 Service Unavailable (CRM)</code></td><td>1</td></tr></tbody></table></div>
+<h2>הלולאות הגרועות</h2>
+<div class="tw"><table><thead><tr><th>trace</th><th>שאלה</th><th>אותה קריאה</th><th>קריאות למודל</th><th>זמן</th><th>עלות</th></tr></thead><tbody></tbody></table></div>
+</main></body></html>
